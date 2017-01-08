@@ -1,0 +1,1 @@
+`bypy --select-fastest-mirror <cmd>`
