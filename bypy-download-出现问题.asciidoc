@@ -1,0 +1,2 @@
+已经验证成功，可以上传文件，可以查看目录列表，但是download时 返回的是  HTTP Status Code: 403
+ {u'error_code': 4, u'error_msg': u'No permission to do this operation', u'request_id': 5921426235314003905}
