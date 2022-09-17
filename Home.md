@@ -1,3 +1,3 @@
 ## Install
 
-[Download installer](http://goo-gl.me/OQA01)
+[Download installer](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
